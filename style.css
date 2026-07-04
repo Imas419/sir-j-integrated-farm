@@ -1,0 +1,328 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@400;700&family=Inter:wght@400;500&display=swap');
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+:root {
+    --color-bg: #F5F1E8;
+    --color-primary: #2D4A2B;
+    --color-primary-dark: #3A5A40;
+    --color-accent: #C1592D;
+    --color-text: #2B2419;
+    --color-text-light: #5A5347;
+
+    --font-heading: 'Fraunces', serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Fraunces', serif;
+}
+
+body,
+p {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Header and nav bar */
+header {
+    display: flex;
+    position: sticky;
+    top: 0;
+    justify-content: space-around;
+    background-image: linear-gradient(to right, var(--color-primary), var(--color-primary-dark));
+    width: 100%;
+    padding: 2rem 2rem;
+    align-items: center;
+}
+
+h1 {
+    color: var(--color-bg);
+}
+
+nav {
+    width: 50%;
+    margin-top: 0.5%;
+}
+
+ul {
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+
+}
+
+li a {
+    color: var(--color-bg);
+    text-decoration: none;
+    font-size: 25px;
+    padding: 1rem 1rem;
+}
+
+li a:hover {
+    color: var(--color-primary);
+    text-decoration: none;
+    background-color: var(--color-bg);
+    border-radius: 10px;
+    border-color: var(--color-primary);
+}
+
+/* Hero section  */
+.hero {
+    min-height: 80vh;
+    background-color: var(--color-bg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.hero h2 {
+    font-size: 50px;
+    color: var(--color-text);
+    align-self: center;
+}
+
+.hero a {
+    border: 1px solid black;
+    padding: 1rem 1rem;
+    font-size: 25px;
+    align-self: center;
+    border-radius: 10px 10px;
+    background-color: var(--color-accent);
+    color: #ffffff;
+    text-decoration: none;
+    border-color: #ffffff;
+}
+
+.hero a:hover {
+    background-color: #ffffff;
+    color: var(--color-accent);
+    border-color: var(--color-accent);
+
+}
+
+/* About section */
+.about {
+    background-color: var(--color-primary);
+    padding: 4rem;
+    min-height: 60vh;
+}
+
+.about h2 {
+    color: var(--color-bg);
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 2rem;
+}
+
+.about p {
+    font-size: 1.3rem;
+    line-height: 1.9;
+    max-width: 800px;
+    margin: 0 auto;
+    color: rgb(236, 253, 252);
+}
+
+/* Products section */
+.products {
+    padding: 3rem;
+}
+
+.products h2 {
+    text-align: center;
+    font-size: 50px;
+}
+
+/* Product listing (The container for the products) */
+.listing {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/*  Product card (Styling for all three cards for the products) */
+.product-card {
+    width: 280px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product-card h3 {
+    margin-top: 1rem;
+    color: var(--color-text);
+}
+
+.product-card .size {
+    color: var(--color-text-light);
+    margin-top: 0.5rem;
+}
+
+.product-card .price {
+    color: var(--color-accent);
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-top: 0.5rem;
+}
+
+.product-card a {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.6rem 1.5rem;
+    background-color: var(--color-accent);
+    color: #ffffff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.product-card a:hover {
+    background-color: var(--color-primary);
+}
+
+/* Contact section */
+.contact {
+    background-color: var(--color-primary-dark);
+    padding: 4rem;
+}
+
+.contact h2 {
+    text-align: center;
+    font-size: 50px;
+    color: var(--color-bg);
+    margin-bottom: 2rem;
+}
+.contact label {
+    display: block;
+    color: var(--color-bg);
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+/* contact details (form) */
+.details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1.5rem;
+    /* font-size: 35px; */
+    color: #ffffff;
+}
+
+.name {
+    padding: 1.2rem;
+    height: 2.5rem;
+    font-size: 25px;
+    border-radius: 5px;
+}
+
+.message {
+    margin-top: 1rem;
+    padding: 1.2rem;
+    font-size: 25px;
+}
+.name, .message {
+    width: 100%;
+    max-width: 600px;
+    margin-bottom: 1.5rem;
+}
+.name, .message, .submit {
+    font-family: var(--font-body);
+}
+.submit {
+    background-color: var(--color-accent);
+    color: var(--color-bg);
+    box-shadow: 0 3px 4px black;
+    padding: 1.5rem;
+    border-radius: 10px;
+    font-size: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+.submit:hover {
+    background-color: var(--color-bg);
+    color: var(--color-accent);
+    border-color: var(--color-accent);
+}
+/* footer */
+footer{
+    background-color: var(--color-text);
+    text-align: center;
+    color: var(--color-bg);
+    padding: 1.5rem;
+}
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    ul {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+
+    .about h2,
+    .products h2,
+    .contact h2 {
+        font-size: 2rem;
+    }
+
+    .about p {
+        font-size: 1rem;
+    }
+
+    .product-card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .submit {
+        font-size: 1.2rem;
+        padding: 1rem;
+    }
+}
+@media (max-width: 430px) {
+    ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.3rem;
+    }
+
+    li a {
+        font-size: 1.1rem;
+        padding: 0.5rem;
+    }
+    h1 {
+    font-size: 1.5rem;
+}
+}
